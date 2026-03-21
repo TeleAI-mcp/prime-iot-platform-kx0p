@@ -1,2 +1,3 @@
-# prime-iot-platform-kx0p
-Automated issue comment bot repository
+# Prime Iot Platform Kx0P
+
+Automated issue comment bot repository.
